@@ -11,10 +11,11 @@ Only the latest build of each app is available for download.
 - [Older iPads, iPadOS 12.2 to 14](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-legacy-1.0-19): `iCarCast-iPad-ios12.2-1.0-19.ipa`. Experimental, not yet tested on an
   iPadOS 12–14 iPad; please report your iPad model and version. No browser screen on iPadOS 12.
 
-## CarCast for macOS 1.0 (7), preview — December 2026
+## CarCast for macOS 1.0 (8), preview — December 2026
 
-[Download the DMG](https://github.com/rPlayAI/carcast-public/releases/tag/macos-1.0-7).
+[Download the DMG](https://github.com/rPlayAI/carcast-public/releases/tag/macos-1.0-8).
 
+- **New in build 8**: fixes a possible hang when a CarPlay music stream closes.
 - **Wired and wireless CarPlay** in a window, with the instrument cluster, Siri, calls and CarPlay video playback.
 - **More reliable connections**: wireless CarPlay connects and reconnects on macOS 27, and closing the CarPlay window really ends the session.
 - **Music fix**: with video playback on, music could go silent a few seconds after it started.
