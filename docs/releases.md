@@ -1,5 +1,22 @@
 # Release notes
 
+## CarCast for macOS 1.0 (7), preview — December 2026
+
+[Download the DMG](https://github.com/rPlayAI/carcast-public/releases/tag/macos-1.0-7).
+
+- **Wired and wireless CarPlay** in a window, with the instrument cluster, Siri, calls and CarPlay video playback.
+- **More reliable connections**: wireless CarPlay connects and reconnects on macOS 27, and closing the CarPlay window really ends the session.
+- **Music fix**: with video playback on, music could go silent a few seconds after it started.
+- **Protocol Inspector (preview)**: shows the last 20 messages of a session.
+- **macOS 13 or later, Apple silicon or Intel.** Signed and notarized. Preview build: it stops working on 2027-03-22.
+
+## Android 0.3.28 — December 2026
+
+[Download the APK](https://github.com/rPlayAI/carcast-public/releases/tag/android-0.3.28).
+
+- **Music fix**: with video playback on, CarPlay music could go silent a few seconds after it started.
+- **Test build**: it stops working 90 days after it was built (2027-03-22). Newer builds will be posted here.
+
 ## iCarCast for iPad 1.0 (15) — November 2026
 
 **For iPad only: the receiver end.** The iPad becomes the wireless CarPlay screen; it has no Connect or This iPhone,
