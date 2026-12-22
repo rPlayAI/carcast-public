@@ -8,6 +8,9 @@ Only the latest build of each app is available for download.
 
 - **Music fix**: with video playback on, CarPlay music could go silent a few seconds after it started.
 
+- [Older iPads, iPadOS 12.2 to 14](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-legacy-1.0-19): `iCarCast-iPad-ios12.2-1.0-19.ipa`. Experimental, not yet tested on an
+  iPadOS 12–14 iPad; please report your iPad model and version. No browser screen on iPadOS 12.
+
 ## CarCast for macOS 1.0 (7), preview — December 2026
 
 [Download the DMG](https://github.com/rPlayAI/carcast-public/releases/tag/macos-1.0-7).
@@ -29,9 +32,6 @@ Only the latest build of each app is available for download.
 
 **For iPad only: the receiver end.** The iPad becomes the wireless CarPlay screen; it has no Connect or This iPhone,
 so the iPhone still uses iCarCast from TestFlight and taps **Connect**. Sideload with AltStore, SideStore or Sideloadly.
-
-- [Older iPads, iPadOS 12.2 to 14](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-legacy-1.0-15): `iCarCast-iPad-ios12.2-1.0-15.ipa`. Experimental, not yet tested on an
-  iPadOS 12–14 iPad; please report your iPad model and version. No browser screen on iPadOS 12.
 
 ## Android 0.3.27 — November 2026
 
