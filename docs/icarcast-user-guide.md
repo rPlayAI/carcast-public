@@ -30,7 +30,7 @@ work. The network doesn't need internet; the iPhone keeps using mobile data for 
   app.
 - **Sideloading (iPad, receiver only):** download the iPad IPA and install it with AltStore, SideStore or Sideloadly
   (with a free Apple ID, re-sign it every 7 days):
-  - [iPadOS 15 and later](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-1.0-15): `iCarCast-iPad-1.0-15.ipa`
+  - [iPadOS 15 and later](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-1.0-19): `iCarCast-iPad-1.0-19.ipa`
   - [Older iPads, iPadOS 12.2 to 14](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-legacy-1.0-15): `iCarCast-iPad-ios12.2-1.0-15.ipa` (experimental; no browser screen on
     iPadOS 12)
 

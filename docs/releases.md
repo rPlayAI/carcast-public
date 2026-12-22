@@ -1,5 +1,11 @@
 # Release notes
 
+## iCarCast for iPad 1.0 (19) — December 2026
+
+[Download the IPA](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-1.0-19) (iPadOS 15 and later, to sideload). Receiver only; the full iCarCast for iPhone and iPad is on [TestFlight](https://testflight.apple.com/join/mgpX2urq).
+
+- **Music fix**: with video playback on, CarPlay music could go silent a few seconds after it started.
+
 ## CarCast for macOS 1.0 (7), preview — December 2026
 
 [Download the DMG](https://github.com/rPlayAI/carcast-public/releases/tag/macos-1.0-7).
