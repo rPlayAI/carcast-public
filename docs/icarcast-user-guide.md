@@ -221,16 +221,12 @@ The iPad (or iPhone) can be the screen for an Android phone too. It's experiment
    home screen. (Turn **CarPlay** off there if you only want Android Auto; one of the two always stays on.)
 2. On the Android phone, once: open **Android Auto › Settings**, tap the **version** 10 times to unlock developer
    settings.
-3. On the Android phone, install **CarCast Launcher**
-   ([download the APK](https://github.com/rPlayAI/carcast-public/releases/tag/launcher-1.0-beta.1)) and open
-   it. It starts Android Auto's head unit server for you (**Start it for me** asks for an Accessibility permission,
-   used only to tap *Start head unit server* in Android Auto's settings) and announces the phone on the network.
-   Without the launcher: **⋮ › Start head unit server** in Android Auto's developer settings, again after each restart.
+3. In Android Auto's settings on the phone, tap **⋮ › Start head unit server**. Do this again after each restart of the
+   phone.
 4. Put both on the same network: the same Wi-Fi at home, or in the car the iPad on the **Android phone's hotspot**
    (an Android phone's hotspot works for Android Auto; it's the iPhone's that doesn't work for CarPlay).
-5. On the iPad, tap **Android Auto**. With the launcher running, CarCast finds the phone by itself and connects (if
-   there are several, pick one). Otherwise enter the phone's IP address (on the phone's hotspot CarCast fills it in)
-   and the port, **5277** unless you changed it, then **Connect**.
+5. On the iPad, tap **Android Auto**. Enter the phone's IP address (on the phone's hotspot CarCast fills it in) and the
+   port, **5277** unless you changed it, then **Connect**.
 
 Android Auto appears on the iPad, landscape, with touch and sound. Tap **Android Auto** again to stop. If it says
 *Waiting for the Android phone*, check the head unit server is running and the address is the phone's (Settings ›
