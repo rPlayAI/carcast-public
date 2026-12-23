@@ -31,20 +31,24 @@ This repository is for **releases, documentation and issues**. The source code i
 
 | Platform | Status | What's included |
 |---|---|---|
-| **macOS** | Available | CarPlay receiver and Protocol Inspector |
+| **macOS** | Available | CarPlay receiver, AirPlay receiver and Protocol Inspector |
 | **Windows** | Available | CarPlay receiver, AirPlay receiver and Protocol Inspector |
 | **Android** (tablets and Android head units) | Available | CarPlay, plus AirPlay, DLNA and USB mirroring |
-| **iOS and iPadOS** | TestFlight beta (or sideload) | iPad: CarPlay receiver, and Android Auto (experimental). iPhone: the same, plus CarPlay on the same iPhone and Connect to another CarCast screen |
+| **iOS and iPadOS** | TestFlight beta (or sideload) | iPad: CarPlay receiver, AirPlay receiver, and Android Auto (experimental). iPhone: the same, plus CarPlay on the same iPhone and Connect to another CarCast screen |
 | **Embedded Linux** (e.g. Allwinner V851S) | OEM firmware license | CarPlay receiver firmware for CarPlay boxes and adapters |
 
-- **macOS.** Focuses on CarPlay and does not include AirPlay. AirPlay receiving and iPhone mirroring on the Mac come from our [rPlay](https://github.com/rPlayAI/rplay-linux) and [rPlayHub](https://github.com/rPlayAI/rPlayHub) projects.
-- **Windows.** Combines CarPlay (wired USB and wireless Bluetooth/Wi-Fi, including CarPlay Ultra cluster gauges) with an optional AirPlay receiver for screen mirroring and video push alongside CarPlay, plus the Protocol Inspector.
+- **macOS.** Combines CarPlay (wired USB and wireless) with an optional AirPlay receiver for screen mirroring and video push alongside CarPlay, plus the CarPlay Ultra cluster and the Protocol Inspector. AirPlay is off by default: turn on *AirPlay alongside CarPlay* in the CarPlay tab. For AirPlay or iPhone mirroring without CarPlay, see also our [rPlay](https://github.com/rPlayAI/rplay-linux) and [rPlayHub](https://github.com/rPlayAI/rPlayHub) projects.
+- **Windows.** Combines CarPlay (wired USB and wireless Bluetooth/Wi-Fi, including CarPlay Ultra cluster gauges) with an optional AirPlay receiver for screen mirroring and video push alongside CarPlay, plus the Protocol Inspector. AirPlay is on by default.
+- **iOS and iPadOS.** The CarPlay screen also receives AirPlay: an iPhone, iPad or Mac mirrors its screen on its own or beside CarPlay, and apps' AirPlay video plays there too.
 - **Embedded Linux.** CarCast runs as firmware on low-cost SoCs such as the Allwinner V851S, the chips inside CarPlay boxes and wireless adapters. It's available to device makers under an OEM firmware license (see [OEM licensing](#oem-licensing)).
 - **Android.** This version combines CarPlay with an AirPlay receiver, a DLNA renderer and USB screen mirroring, which makes it a complete phone-connectivity solution for **Android head units**:
   - CarPlay for iPhones.
   - Screen mirroring with Bluetooth control of the phone.
   - Video and music pushed from iPhones over AirPlay.
+  - AirPlay mirroring alongside CarPlay, picture-in-picture (optional).
   - Casts from Android phones and video apps over DLNA.
+
+> **CarPlay and AirPlay at the same time** need iOS 27 or later on the iPhone that runs both; earlier versions of iOS drop one of the two.
 
 ## Demo
 
@@ -102,7 +106,7 @@ With an iPhone that supports **CarPlay Ultra**, the iPhone sends its gauge-clust
 CarCast subscribes to the iPhone's **Now Playing updates over iAP2**, as a car with a cluster or a driver display does.
 
 - **Track details:** title, artist, album, elapsed time and the app that's playing.
-- **Shown on a Now Playing card** on Android, and every update can be inspected in the Protocol Inspector on macOS.
+- **Shown on a Now Playing card** on Android, and every update can be inspected in the Protocol Inspector on macOS and Windows.
 
 ## macOS
 

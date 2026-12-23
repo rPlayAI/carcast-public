@@ -43,7 +43,7 @@ Each mode has its own tab: **CarPlay**, **Mirroring**, **AirPlay** and **DLNA**.
 - **Return to Car.** The car icon in CarPlay switches to the native screen, and one tap takes you back to CarPlay.
 - **More than CarPlay.**
   - **Mirroring:** shows the iPhone screen, with Bluetooth control of the phone.
-  - **AirPlay receiver.**
+  - **AirPlay receiver:** screen mirroring, and video and music pushed from apps. It can also run alongside CarPlay, with the mirror picture-in-picture (iOS 27 or later; off by default: Settings › AirPlay › *AirPlay alongside CarPlay*).
   - **DLNA renderer.**
 - **Share logs.** Send a session log after a failed connect.
 

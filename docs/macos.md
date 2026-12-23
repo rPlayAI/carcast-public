@@ -17,7 +17,18 @@
 - **Instrument cluster.** A second display for the cluster stream (maps and turn-by-turn cards).
 - **Audio.** Media, navigation prompts, Siri and phone calls.
 - **Video in the car.** Video from supported apps plays on the CarPlay screen.
+- **CarPlay Ultra.** CarCast draws the iPhone's Ultra instrument cluster (speedometer, tachometer and gauges) with simulated car data. Off by default: turn on *Vehicle data* and *CarPlay Ultra gauges* in the CarPlay tab.
+- **AirPlay alongside CarPlay.** The Mac also shows up as an AirPlay receiver, so an iPhone can mirror its screen while CarPlay runs, and apps can push video to it. Off by default; see [AirPlay](#airplay).
 - **Protocol inspector.** Logs the phone ↔ head-unit conversation in readable form (iAP2 messages, AirPlay control requests, stream setup). The usual question this answers is why a phone or app behaves differently in the car.
+
+## AirPlay
+
+1. In CarCast, open the **CarPlay** tab, scroll to **AirPlay** and turn on **AirPlay alongside CarPlay**.
+2. On the iPhone, on the same Wi-Fi as the Mac, open Control Center › **Screen Mirroring** and choose CarCast. If the first try doesn't connect, try again.
+
+- **With CarPlay running**, the mirror shows picture-in-picture over the CarPlay window; double-click it for a bigger one. This needs iOS 27 or later: earlier versions of iOS drop one of the two.
+- **Without CarPlay**, the mirror opens in its own window.
+- **Pushed video** is a second option below it, also off by default: an app's AirPlay button (YouTube, for example) then plays the video on the Mac, which needs internet.
 
 ## Protocol Inspector
 
@@ -40,6 +51,8 @@
   - Instrument cluster.
   - Knob or touch-only input.
   - Now Playing.
+  - Vehicle data and CarPlay Ultra gauges.
+  - AirPlay alongside CarPlay.
   - Car logo.
 - **Control:** sets how the Mac's mouse and keyboard drive the iPhone (relative mouse, absolute mouse or touch).
 - **Knob:** an on-screen rotary controller for head units without a touchscreen, also usable from the keyboard.

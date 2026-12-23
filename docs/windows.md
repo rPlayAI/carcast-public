@@ -13,7 +13,7 @@
 - **Connection Mode selector.** Choose **Auto (USB first)** (default: USB takes precedence when plugged in and falls back to Wireless when unplugged), **Wireless (allow USB charging)** (runs Wireless Bluetooth/Wi-Fi CarPlay while the iPhone stays plugged into USB for power or logs), or **USB only**.
 - **CarPlay Ultra and Instrument Cluster.** Supports CarPlay's secondary instrument-cluster display and renders **CarPlay Ultra** cluster gauge themes (speedometer, tachometer, gear, fuel, range and temperatures, with simulated vehicle data) in a dedicated `1920×720` cluster window.
 - **CarPlay Video Playback.** Plays video handed off by supported CarPlay apps (including on iOS 27) with buffered audio.
-- **AirPlay alongside CarPlay.** Optional co-existing AirPlay receiver for screen mirroring and pushed video from an app's AirPlay button while CarPlay is running.
+- **AirPlay alongside CarPlay.** Optional co-existing AirPlay receiver for screen mirroring and pushed video from an app's AirPlay button while CarPlay is running. On by default; turn it off, or rename the receiver, on the Home tab. An iPhone needs iOS 27 or later to run CarPlay and mirror at the same time.
 - **Protocol Inspector (preview).** Real-time diagnostics showing the last 20 messages of a session (iAP2 packets, RTSP exchanges, vehicle data and UI-sync telemetry).
 
 ## CarPlay Ultra

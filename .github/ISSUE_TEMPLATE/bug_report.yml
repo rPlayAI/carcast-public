@@ -14,7 +14,9 @@ body:
     attributes:
       label: Platform
       options:
+        - Windows
         - macOS
+        - iOS / iPadOS
         - Android
     validations:
       required: true
@@ -22,13 +24,13 @@ body:
     id: app
     attributes:
       label: CarCast version
-      placeholder: "macOS 1.0.1 / Android 0.3.4"
+      placeholder: "Windows 1.0.1 / macOS 1.0 (8) / iCarCast 1.0 (19) / Android 0.3.28"
     validations:
       required: true
   - type: input
     id: host
     attributes:
-      label: Mac or Android device, OS version
+      label: PC, Mac, iPad or Android device, OS version
       placeholder: "MacBook Air M2, macOS 26 / Pixel Tablet, Android 16"
   - type: input
     id: phone
@@ -49,7 +51,8 @@ body:
         - Audio
         - Video in the car
         - Protocol Inspector
-        - Mirroring / AirPlay / DLNA (Android)
+        - AirPlay / mirroring
+        - DLNA (Android)
         - Other
   - type: textarea
     id: more

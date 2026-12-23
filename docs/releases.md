@@ -8,7 +8,7 @@ Only the latest build of each app is available for download.
 
 - **Wired and wireless CarPlay**: reliable USB CDC-NCM CarPlay (including iOS 27) and wireless CarPlay over Bluetooth with Windows Mobile Hotspot or shared Wi-Fi, with a **Connection Mode** selector (*Auto (USB first)*, *Wireless (allow USB charging)*, and *USB only*).
 - **CarPlay Ultra**: renders the iPhone's CarPlay Ultra instrument-cluster theme (speedometer, tachometer, gear, fuel, range and temperatures, with simulated vehicle data) alongside the main CarPlay screen.
-- **AirPlay alongside CarPlay**: optional screen mirroring and pushed video running alongside CarPlay.
+- **AirPlay alongside CarPlay**: optional screen mirroring and pushed video running alongside CarPlay (on by default).
 - **Music fix**: with video playback on, CarPlay music could go silent a few seconds after it started.
 - **Protocol Inspector (preview)**: shows the last 20 messages of a session.
 - **Windows 11 or Windows 10 (64-bit).** Unsigned preview installer (Windows SmartScreen may warn). Preview build: it stops working on 2027-03-23.
@@ -28,6 +28,8 @@ Only the latest build of each app is available for download.
 
 - **New in build 8**: fixes a possible hang when a CarPlay music stream closes.
 - **Wired and wireless CarPlay** in a window, with the instrument cluster, Siri, calls and CarPlay video playback.
+- **AirPlay alongside CarPlay** (optional, off by default): an iPhone on iOS 27 can screen-mirror while CarPlay runs, and apps can push video. Turn it on in the CarPlay tab.
+- **CarPlay Ultra** gauges with simulated car data (optional, off by default).
 - **More reliable connections**: wireless CarPlay connects and reconnects on macOS 27, and closing the CarPlay window really ends the session.
 - **Music fix**: with video playback on, music could go silent a few seconds after it started.
 - **Protocol Inspector (preview)**: shows the last 20 messages of a session.
