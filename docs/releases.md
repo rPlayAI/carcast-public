@@ -2,6 +2,17 @@
 
 Only the latest build of each app is available for download.
 
+## CarCast for Windows 1.0.1, preview — December 2026
+
+[Download the installer](https://github.com/rPlayAI/carcast-public/releases/tag/windows-1.0.1) (`CarCast-Setup-1.0.1-x64.exe`).
+
+- **Wired and wireless CarPlay**: reliable USB CDC-NCM CarPlay (including iOS 27) and wireless CarPlay over Bluetooth with Windows Mobile Hotspot or shared Wi-Fi, with a **Connection Mode** selector (*Auto (USB first)*, *Wireless (allow USB charging)*, and *USB only*).
+- **CarPlay Ultra**: renders the iPhone's CarPlay Ultra instrument-cluster theme (speedometer, tachometer, gear, fuel, range and temperatures, with simulated vehicle data) alongside the main CarPlay screen.
+- **AirPlay alongside CarPlay**: optional screen mirroring and pushed video running alongside CarPlay.
+- **Music fix**: with video playback on, CarPlay music could go silent a few seconds after it started.
+- **Protocol Inspector (preview)**: shows the last 20 messages of a session.
+- **Windows 11 or Windows 10 (64-bit).** Unsigned preview installer (Windows SmartScreen may warn). Preview build: it stops working on 2027-03-23.
+
 ## iCarCast for iPad 1.0 (19) — December 2026
 
 [Download the IPA](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-1.0-19) (iPadOS 15 and later, to sideload). Receiver only; the full iCarCast for iPhone and iPad is on [TestFlight](https://testflight.apple.com/join/mgpX2urq).

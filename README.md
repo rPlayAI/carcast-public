@@ -32,12 +32,13 @@ This repository is for **releases, documentation and issues**. The source code i
 | Platform | Status | What's included |
 |---|---|---|
 | **macOS** | Available | CarPlay receiver and Protocol Inspector |
-| **Windows** | Available | CarPlay receiver and Protocol Inspector |
+| **Windows** | Available | CarPlay receiver, AirPlay receiver and Protocol Inspector |
 | **Android** (tablets and Android head units) | Available | CarPlay, plus AirPlay, DLNA and USB mirroring |
 | **iOS and iPadOS** | TestFlight beta (or sideload) | iPad: CarPlay receiver, and Android Auto (experimental). iPhone: the same, plus CarPlay on the same iPhone and Connect to another CarCast screen |
 | **Embedded Linux** (e.g. Allwinner V851S) | OEM firmware license | CarPlay receiver firmware for CarPlay boxes and adapters |
 
-- **Desktop (macOS and Windows).** These versions focus on CarPlay and do not include AirPlay. AirPlay receiving and iPhone mirroring on the desktop come from our [rPlay](https://github.com/rPlayAI/rplay-linux) and [rPlayHub](https://github.com/rPlayAI/rPlayHub) projects.
+- **macOS.** Focuses on CarPlay and does not include AirPlay. AirPlay receiving and iPhone mirroring on the Mac come from our [rPlay](https://github.com/rPlayAI/rplay-linux) and [rPlayHub](https://github.com/rPlayAI/rPlayHub) projects.
+- **Windows.** Combines CarPlay (wired USB and wireless Bluetooth/Wi-Fi, including CarPlay Ultra cluster gauges) with an optional AirPlay receiver for screen mirroring and video push alongside CarPlay, plus the Protocol Inspector.
 - **Embedded Linux.** CarCast runs as firmware on low-cost SoCs such as the Allwinner V851S, the chips inside CarPlay boxes and wireless adapters. It's available to device makers under an OEM firmware license (see [OEM licensing](#oem-licensing)).
 - **Android.** This version combines CarPlay with an AirPlay receiver, a DLNA renderer and USB screen mirroring, which makes it a complete phone-connectivity solution for **Android head units**:
   - CarPlay for iPhones.
@@ -93,8 +94,8 @@ A car often has more than one screen. CarCast gives the phone the **main CarPlay
 
 With an iPhone that supports **CarPlay Ultra**, the iPhone sends its gauge-cluster theme to the car, and the car draws the speedometer, tachometer and other gauges itself, around the phone's map.
 
-- **CarCast draws the Ultra cluster** on Android with simulated car data (speed, rpm, fuel, range), next to the main CarPlay screen.
-- **On by default** on Android: turn it off in Settings › Display › CarPlay Ultra.
+- **CarCast draws the Ultra cluster** on Android, macOS and Windows with simulated car data (speed, rpm, fuel, range, gear and temperatures), next to the main CarPlay screen.
+- **On by default** on Android (Settings › Display › CarPlay Ultra), and available as a toggle on Windows and macOS.
 
 ### iAP2 media track info (Now Playing)
 
@@ -118,6 +119,8 @@ CarCast subscribes to the iPhone's **Now Playing updates over iAP2**, as a car w
 ![CarPlay on Windows 11 with CarCast](screenshots/windows-desktop-carplay.png)
 
 *CarPlay from an iPhone 12 on **iOS 27.2**, running live on Windows 11 with CarCast. The dedicated CarPlay screen features a top-aligned companion toolbar with Home, Back, knob rotary controls, and screenshot/recording actions.*
+
+**Download:** [CarCast for Windows 1.0.1, preview](https://github.com/rPlayAI/carcast-public/releases/tag/windows-1.0.1) (`CarCast-Setup-1.0.1-x64.exe`, Windows 11 or Windows 10 64-bit; unsigned installer — Windows SmartScreen may warn; stops working on 2027-03-23; the Protocol Inspector shows the last 20 messages).
 
 **[Windows guide](docs/windows.md)**: everything about CarCast on Windows, with screenshots.
 

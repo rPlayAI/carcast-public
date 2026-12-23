@@ -4,22 +4,43 @@
 
 ![CarPlay on Windows 11 with CarCast](../screenshots/windows-desktop-carplay.png)
 
-*CarPlay from an iPhone 12 on **iOS 27.2**, running live on Windows 11 with CarCast. The dedicated CarPlay screen features a top-aligned companion toolbar with Home, Back, knob rotary controls, and screenshot/recording actions.*
+*CarPlay running live on Windows 11 with CarCast, alongside its companion toolbar with Home, Back, rotary knob controls, and screenshot/recording actions.*
+
+**Download:** [CarCast for Windows 1.0.1, preview](https://github.com/rPlayAI/carcast-public/releases/tag/windows-1.0.1) (`CarCast-Setup-1.0.1-x64.exe`, Windows 11 or Windows 10 64-bit; unsigned installer — Windows SmartScreen may warn; stops working on 2027-03-23; the Protocol Inspector shows the last 20 messages).
+
+- **Wired CarPlay over USB.** Connect an iPhone with a USB cable and CarPlay starts automatically in a dedicated window with low latency. Unlock the iPhone and tap **Trust** if prompted.
+- **Wireless CarPlay.** Pair the iPhone with the PC over Bluetooth and connect over **Windows Mobile Hotspot** (direct 5 GHz AP, ideal when on hotel or public Wi-Fi) or a shared Wi-Fi router. Bluetooth automatically disconnects once CarPlay hands off to Wi-Fi.
+- **Connection Mode selector.** Choose **Auto (USB first)** (default: USB takes precedence when plugged in and falls back to Wireless when unplugged), **Wireless (allow USB charging)** (runs Wireless Bluetooth/Wi-Fi CarPlay while the iPhone stays plugged into USB for power or logs), or **USB only**.
+- **CarPlay Ultra and Instrument Cluster.** Supports CarPlay's secondary instrument-cluster display and renders **CarPlay Ultra** cluster gauge themes (speedometer, tachometer, gear, fuel, range and temperatures, with simulated vehicle data) in a dedicated `1920×720` cluster window.
+- **CarPlay Video Playback.** Plays video handed off by supported CarPlay apps (including on iOS 27) with buffered audio.
+- **AirPlay alongside CarPlay.** Optional co-existing AirPlay receiver for screen mirroring and pushed video from an app's AirPlay button while CarPlay is running.
+- **Protocol Inspector (preview).** Real-time diagnostics showing the last 20 messages of a session (iAP2 packets, RTSP exchanges, vehicle data and UI-sync telemetry).
+
+## CarPlay Ultra
+
+| CarPlay Ultra Cluster Gauges | CarPlay Ultra Apps |
+|---|---|
+| ![CarPlay Ultra cluster gauges on Windows](../screenshots/windows-carplay-ultra.png) | ![CarPlay Ultra app grid on Windows](../screenshots/windows-carplay-ultra-apps.png) |
+
+*CarPlay Ultra on Windows 11: CarCast receives the iPhone's Ultra theme package and draws the speedometer, tachometer, gear, range and temperature gauges with simulated car data alongside the main CarPlay Ultra display.*
 
 ## The app
 
-| Desktop Overview | CarPlay Display | Main Control |
-|---|---|---|
-| ![Desktop](../screenshots/windows-desktop-carplay.png) | ![CarPlay](../screenshots/windows-carplay-home.png) | ![Control](../screenshots/windows-app-home.png) |
+| Home | CarPlay Settings |
+|---|---|
+| ![Home](../screenshots/windows-app-home.png) | ![CarPlay settings](../screenshots/windows-app-carplay.png) |
 
-- **Wired CarPlay over USB CDC-NCM:** Connect an iPhone via USB cable and CarPlay starts automatically in a native window with low latency.
-- **Top-Aligned Companion Toolbar:** Floating, rounded pill matching the macOS layout with fast access to Home, Back, Rotary knob controls, and screenshot tools.
-- **CarPlay Video Playback:** Multi-threaded FFmpeg engine with H.264 video decoding, NV12 rendering, and resampled 48kHz audio.
-- **Instrument Cluster Display:** Dedicated cluster display window support for turn-by-turn navigation cards and maps.
-- **Protocol & Session Inspector:** Real-time diagnostics for iAP2 packets, RTSP exchanges, and AirPlay stream telemetry.
+| Desktop Overview | CarPlay Display |
+|---|---|
+| ![Desktop](../screenshots/windows-desktop-carplay.png) | ![CarPlay](../screenshots/windows-carplay-home.png) |
 
-Requirements: a PC running Windows 11 or Windows 10 (64-bit), an iPhone with CarPlay enabled, and a USB cable.
+- **Home:** starts and stops the receiver, toggles CarPlay Ultra gauges, selects the USB/Wireless connection mode, and controls the co-existing AirPlay receiver.
+- **CarPlay:** configures the display preset, video in the car, instrument cluster and CarPlay Ultra theme settings, touch/knob input, Now Playing, and car brand logo.
+- **Control & Knob:** configures mouse/touch mapping and provides an on-screen rotary controller.
+- **BT:** manages Bluetooth pairing and chooses between Windows Mobile Hotspot (5 GHz direct AP) and shared Wi-Fi for wireless CarPlay.
+
+Requirements: a PC running Windows 11 or Windows 10 (64-bit), an iPhone with CarPlay enabled, and a USB cable or Bluetooth and Wi-Fi.
 
 ## Windows Installation
 
-Download and run the self-contained installer **`CarCast-Setup-1.0.0-x64.exe`** (available under Releases). The setup wizard bundles all required runtime libraries (FFmpeg codecs, SDL2 audio/video, libimobiledevice, Apple Bonjour) and automatically configures the necessary USB filter drivers with desktop and Start Menu shortcuts.
+Download and run the self-contained installer **[`CarCast-Setup-1.0.1-x64.exe`](https://github.com/rPlayAI/carcast-public/releases/tag/windows-1.0.1)** (available under Releases). Because this preview installer is not code-signed, Windows SmartScreen may show a prompt — click **More info** → **Run anyway**. The setup wizard bundles all required runtime libraries (FFmpeg codecs, SDL2 audio/video, libimobiledevice, Wintun, UsbDk, Apple Bonjour) and creates desktop and Start Menu shortcuts.
