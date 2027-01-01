@@ -77,8 +77,8 @@ In the iPad IPA (build 26 and later), the iPad can also appear on the iPhone as 
 CarCast on the iPhone. This needs an iPhone where iOS has CarPlay over Bluetooth LE turned on. Current iOS versions keep
 it off, so on most iPhones the iPad won't appear; use **Connect** instead.
 
-1. On the iPad, set your network and its password in Settings › Wi-Fi › **Wi-Fi for CarPlay**, and leave
-   **Bluetooth LE (CarPlay)** on. The iPhone and the iPad must be able to reach each other on that network.
+1. On the iPad, enter your network's name and password in Settings › Wi-Fi › **Wi-Fi for CarPlay** and tap **Save**
+   (without it the iPhone stays on "Connecting…"). Leave **Bluetooth LE (CarPlay)** on. The iPhone and the iPad must be able to reach each other on that network.
 2. Keep CarCast open on the iPad. On the iPhone, tap `CarCast-XXXX` in Settings › Bluetooth or Settings › General ›
    CarPlay, check that both screens show the same code, and accept CarPlay.
 
