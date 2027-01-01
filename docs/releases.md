@@ -13,10 +13,11 @@ Only the latest build of each app is available for download.
 - **Protocol Inspector (preview)**: shows the last 20 messages of a session.
 - **Windows 11 or Windows 10 (64-bit).** Unsigned preview installer (Windows SmartScreen may warn). Preview build: it stops working on 2027-03-23.
 
-## iCarCast for iPad 1.0 (19) — December 2026
+## iCarCast for iPad 1.0 (25) — January 2027
 
-[Download the IPA](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-1.0-19) (iPadOS 15 and later, to sideload). Receiver only; the full iCarCast for iPhone and iPad is on [TestFlight](https://testflight.apple.com/join/mgpX2urq).
+[Download the IPA](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-1.0-25) (iPadOS 15 and later, to sideload). Receiver only; the full iCarCast for iPhone and iPad is on [TestFlight](https://testflight.apple.com/join/mgpX2urq).
 
+- **New in build 25**: fixes a possible hang when a CarPlay music stream closes.
 - **Music fix**: with video playback on, CarPlay music could go silent a few seconds after it started.
 
 - [Older iPads, iPadOS 12.2 to 14](https://github.com/rPlayAI/carcast-public/releases/tag/ios-ipad-legacy-1.0-19): `iCarCast-iPad-ios12.2-1.0-19.ipa`. Experimental, not yet tested on an
